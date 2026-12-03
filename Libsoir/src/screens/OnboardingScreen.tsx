@@ -4,7 +4,6 @@ import { BookOpen, CloudOff, ArrowRight, FileUp, BookmarkPlus,} from "lucide-rea
 import { SafeAreaView } from "react-native-safe-area-context";
 import { colors, typography, spacing, radius } from "../theme";
 
-
 interface OnboardingScreenProps {
   onOpenLibsoir: () => void;
   onImportBook: () => void;
