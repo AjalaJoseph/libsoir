@@ -1,0 +1,66 @@
+
+{
+  "user": {
+    "name": "Elena",
+    "avatar": null,
+    "readingStreak": 14
+  },
+  "quote": {
+    "text": "A reader lives a thousand lives before he dies. The man who never reads lives only one.",
+    "author": "George R. R. Martin"
+  },
+  "continueReading": {
+    "id": "book-001",
+    "title": "Klara and the Sun",
+    "author": "Kazuo Ishiguro",
+    "cover": null,
+    "progress": 68,
+    "remainingTime": "2h 15m"
+  },
+  "recommendedBooks": [
+    {
+      "id": "book-002",
+      "title": "Tomorrow, and Tomorrow, and Tomorrow",
+      "author": "Gabrielle Zevin",
+      "cover": "../assets/images/bookimage1.jpg",
+      "rating": 4.8,
+      "genre": "Literary Fiction"
+    },
+    {
+      "id": "book-003",
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "cover": "../assets/images/bookimage1.jpg",
+      "rating": 4.9,
+      "genre": "Science Fiction"
+    },
+    {
+      "id": "book-004",
+      "title": "The Midnight Library",
+      "author": "Matt Haig",
+      "cover": "../assets/images/bookimage1.jpg",
+      "rating": 4.7,
+      "genre": "Magical Realism"
+    }
+  ],
+  "popularBooks": [
+    {
+      "id": "book-005",
+      "rank": 1,
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "cover": null,
+      "genre": "Sci-Fi",
+      "format": "Paperback"
+    },
+    {
+      "id": "book-006",
+      "rank": 2,
+      "title": "Demon Copperhead",
+      "author": "Barbara Kingsolver",
+      "cover": null,
+      "genre": "Literary Fiction",
+      "format": "EPUB"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
     "scheme": "libsoir",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/images/Libsoir_Logo-removebg-preview.png",
     "userInterfaceStyle": "light",
     "backgroundColor": "#F7F8FC",
     "primaryColor": "#315CBB",

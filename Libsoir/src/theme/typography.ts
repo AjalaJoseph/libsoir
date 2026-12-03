@@ -29,7 +29,7 @@ export const typography = {
 
   headlineMedium: {
     fontFamily: fontFamily.semiBold,
-    fontSize: 18,
+    fontSize: 20,
     fontWeight: "600",
     lineHeight: 26,
     letterSpacing: -0.18,
